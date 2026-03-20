@@ -1,0 +1,4 @@
+# Dominios de ejemplo para escaneo batch
+example.com
+api.example.com
+shop.example.com

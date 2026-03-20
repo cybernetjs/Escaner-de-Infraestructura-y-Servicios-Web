@@ -1,0 +1,5 @@
+# Proxies HTTP/HTTPS de ejemplo
+# Formato: http://ip:puerto
+# Solo usar proxies autorizados/propios.
+http://127.0.0.1:8080
+http://127.0.0.1:8888

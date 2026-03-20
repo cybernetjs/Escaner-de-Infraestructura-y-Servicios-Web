@@ -1,0 +1,11 @@
+services:
+  scanner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: scanner-infra-web:latest
+    working_dir: /app
+    volumes:
+      - ./output:/app/output
+      - ./orchestrator:/app/orchestrator:ro
+    command: ["--help"]
